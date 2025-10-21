@@ -89,7 +89,7 @@ def extract_pdf_metadata(file_path):
 
 
 def load_document(file_path):
-    """Load document using MarkItDown or fallback to OCR"""
+    """Load document using MarkItDown, fallback to OCR"""
     print(f"📄 Loading document: {os.path.basename(file_path)}")
     try:
         text = MarkItDown().convert(file_path).text_content.strip()
