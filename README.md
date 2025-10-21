@@ -89,3 +89,7 @@ This RAG pipeline demonstrates how retrieval-augmented systems can be built and 
 - Streamlit interface allows users to upload documents, ask questions, and see responses.
 - Chatbot displays retrieval history and intents, enabling easy debugging and evaluation.
 - Logs show which chunks and embeddings were used for each response.
+
+## Considerations for Adding to this code
+- The `.env` file will need to be manually created on the local system with relevant password information.
+- The `virtual environment` (venv) and `__pycache__` folders will need to be manually created on the local system.
