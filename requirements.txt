@@ -1,0 +1,29 @@
+# ─── Core Frameworks ──────────────────────────────────────────────
+langchain
+langchain-core
+langchain-text-splitters
+langchain-google-genai
+langgraph
+
+# ─── Embeddings & NLP ────────────────────────────────────────────
+sentence-transformers
+nltk
+scikit-learn
+
+# ─── Data & Storage ──────────────────────────────────────────────
+chromadb
+pymongo
+
+# ─── PDF & OCR Processing ────────────────────────────────────────
+PyMuPDF
+markitdown[all]
+pdf2image
+pytesseract
+
+# ─── App Framework ───────────────────────────────────────────────
+streamlit
+
+# ─── Environment Utilities ───────────────────────────────────────
+python-dotenv
+typing-extensions
+pydantic
